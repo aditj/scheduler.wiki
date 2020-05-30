@@ -1,27 +1,26 @@
-# _WBSS_: ** World's Best Organizing System**
-### Welcome to the WBSS wiki!
-
-#### Organisation of this wiki:
-- Concepts, Principles and Methods 
-  * Why Organize?
-  * Organizer What?
-  * Components of Organization
-  * Schedule
+# WBOS: _World's Best Organizing System_
+## Welcome to the WBOS wiki!
+## Organisation of this wiki:
+- ### Concepts, Principles and Methods 
+  * #### Why Organize?
+  * #### Organizer What?
+  * #### Components of Organization
+  * #### Schedule
     1. How?
     2. What?
-  * Track 
+  * #### Track 
     1. How?
     2. What?
-  * Feedback
+  * #### Feedback
     1. Feedback on the organization
     2. Feedback on the organization Principles
   * 
-
-- Implementation
-  - Paper Based
+***
+- ### Implementation
+  - #### Paper Based
     - Things Needed
     - Some Basic Implementations (SBIs)
-  - Computer Based
+  - #### Computer Based
     - Software Stack
       - Webapp
         - SBIs
@@ -29,9 +28,10 @@
       - Mobile Application
         - SBIs
         - TODOS
-  - Hybrid?
+  - #### Hybrid?
     - Why Hybrid?
-- Open Problems 
-  - Problems related to principles
-  - Problems related to implementation
+***
+- ### Open Problems 
+  - #### Problems related to principles
+  - #### Problems related to implementation
 
