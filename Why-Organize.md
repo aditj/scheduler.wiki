@@ -1,6 +1,6 @@
 ## Reasons to Organize:
 ### Higher-level reasoning
-- In order to increase entropy (the inevitable fate of the universe), a lower entropy (temporary state) is useful and much more interesting to look at.
+- In order to increase entropy (the inevitable fate), a lower entropy (temporary state) is useful and much more interesting to look at.
 - Organization simplifies things.
 ### Consequence based reasoning
 - Lesser Stress  
